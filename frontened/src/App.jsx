@@ -2,7 +2,7 @@ import Navbar from "./component/Navbar";
 
 import { useEffect, useState } from "react";
 
-const API_URL = "http://localhost:3000/"; // ← Change to your API
+const API_URL = "https://full-api-umer.vercel.app/"; // ← Change to your API
 
 function App() {
   const [products, setProducts] = useState([]);
